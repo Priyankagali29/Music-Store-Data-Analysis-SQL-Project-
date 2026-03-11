@@ -1,4 +1,6 @@
 # Music-Store-Data-Analysis-SQL-Project-
+This project analyzes a Music Store database using SQL to answer business questions related to customer behavior, sales trends, and music preferences.
+
 This project focuses on analyzing a Music Store database using SQL to extract meaningful business insights. The goal is to explore customer purchasing behavior, sales trends, and music preferences by writing analytical SQL queries.
 Through this analysis, the project demonstrates how SQL can be used to answer real-world business questions and support data-driven decision making.
 
